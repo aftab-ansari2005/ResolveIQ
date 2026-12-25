@@ -1,0 +1,1045 @@
+{
+  "metrics": {
+    "model": "BM25 nearest incident only, synthetic",
+    "n": 64,
+    "macro_f1": 0.7394088097892446,
+    "priority_macro_f1": 0.2774407060121346,
+    "precision5": 0.7062499999999998,
+    "recall5": 0.07356770833333333,
+    "MRR5": 0.7484375,
+    "answered": 44,
+    "citation_accuracy": 0.8409090909090909,
+    "groundedness": 1,
+    "mean_ms": 0.375
+  },
+  "rows": [
+    {
+      "title": "Tunnel stalls from home VPN809",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P1",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10001",
+        "action": "Confirm internet works. Check gateway health and reconnect with the approved VPN profile."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "Remote access hangs on hotel wifi",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P2",
+      "prediction": "P3",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": {
+        "ref": "INC-10071",
+        "action": "Check access point health. Rejoin the corporate SSID and test near another access point."
+      },
+      "correct": false,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "Gateway reports VPN809 on connect",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10023",
+        "action": "Confirm internet works. Check gateway health and reconnect with the approved VPN profile."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "No route into office",
+      "expected": "Network",
+      "predicted": "Other",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "Wireless keeps dropping",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10053",
+        "action": "Check access point health. Rejoin the corporate SSID and test near another access point."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "WLAN12 when roaming",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10059",
+        "action": "Check access point health. Rejoin the corporate SSID and test near another access point."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "WiFi drops on second floor",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10085",
+        "action": "Check access point health. Rejoin the corporate SSID and test near another access point."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "No bars in conference suite",
+      "expected": "Network",
+      "predicted": "Other",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "Intranet name lookup fails",
+      "expected": "Network",
+      "predicted": "Access",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.2,
+      "recall": 0.020833333333333332,
+      "rr": 0.2,
+      "answer": {
+        "ref": "INC-10155",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": false,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "DNS3008 for corp hostnames",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10097",
+        "action": "Check the internal DNS servers and conditional forwarders. Flush client DNS cache and retest."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Internal URLs cannot be found",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P1",
+      "prediction": "P2",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "Wiki address does not resolve",
+      "expected": "Network",
+      "predicted": "Network",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10101",
+        "action": "Check the internal DNS servers and conditional forwarders. Flush client DNS cache and retest."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "SSO account blocked",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10145",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "Login says AAD50053",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P1",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10145",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Locked after wrong password",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10149",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Cannot sign in to portal",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10155",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "Need finance folder access",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10196",
+        "action": "Confirm business owner approval. Route to IAM for least privilege assignment and verify access."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Shared drive says IAM403",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10197",
+        "action": "Confirm business owner approval. Route to IAM for least privilege assignment and verify access."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Please grant read permission",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.6,
+      "recall": 0.0625,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10203",
+        "action": "Confirm business owner approval. Route to IAM for least privilege assignment and verify access."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Join finance readers",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10193",
+        "action": "Confirm business owner approval. Route to IAM for least privilege assignment and verify access."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "No approval on my phone",
+      "expected": "Access",
+      "predicted": "Other",
+      "priority": "P2",
+      "prediction": "P3",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "MFA401 during login",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.2,
+      "recall": 0.020833333333333332,
+      "rr": 0.5,
+      "answer": {
+        "ref": "INC-10155",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": false,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "New handset cannot approve sign in",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10241",
+        "action": "Verify identity, remove the stale authenticator registration and re-enrol the new device."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Authenticator stays silent",
+      "expected": "Access",
+      "predicted": "Access",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "Outlook stays offline",
+      "expected": "Email",
+      "predicted": "Email",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10299",
+        "action": "Check Exchange service health. Compare webmail and desktop. If webmail works, turn off Work Offline and reconnect."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Mailbox shows EX800",
+      "expected": "Email",
+      "predicted": "Email",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10289",
+        "action": "Check Exchange service health. Compare webmail and desktop. If webmail works, turn off Work Offline and reconnect."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Email connectivity failing",
+      "expected": "Email",
+      "predicted": "Email",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "No mail since breakfast",
+      "expected": "Email",
+      "predicted": "Other",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "Storage quota reached",
+      "expected": "Email",
+      "predicted": "Email",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10337",
+        "action": "Review mailbox usage. Move eligible mail into the approved archive under retention policy and retry delivery."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "MB552 on send",
+      "expected": "Email",
+      "predicted": "Email",
+      "priority": "P1",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "Full inbox rejects mail",
+      "expected": "Email",
+      "predicted": "Email",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10341",
+        "action": "Review mailbox usage. Move eligible mail into the approved archive under retention policy and retry delivery."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Messages bounce for space",
+      "expected": "Email",
+      "predicted": "Access",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": {
+        "ref": "INC-10155",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": false,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Laptop dies unplugged",
+      "expected": "Hardware",
+      "predicted": "Hardware",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "BAT07 at boot",
+      "expected": "Hardware",
+      "predicted": "Hardware",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10389",
+        "action": "Check battery diagnostics. If health fails, arrange a serviced replacement with desktop support."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Battery will not charge",
+      "expected": "Hardware",
+      "predicted": "Software",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.2,
+      "recall": 0.020833333333333332,
+      "rr": 0.2,
+      "answer": {
+        "ref": "INC-10539",
+        "action": "Clear the Teams client cache, sign out of stale tokens and restart the client."
+      },
+      "correct": false,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Notebook needs mains",
+      "expected": "Hardware",
+      "predicted": "Software",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "Jobs stuck in queue",
+      "expected": "Hardware",
+      "predicted": "Hardware",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10437",
+        "action": "Restart the print spooler on the print server, clear stuck jobs and re-add the printer."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "PRN709 adding printer",
+      "expected": "Hardware",
+      "predicted": "Hardware",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10443",
+        "action": "Restart the print spooler on the print server, clear stuck jobs and re-add the printer."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Floor printer offline",
+      "expected": "Hardware",
+      "predicted": "Hardware",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10433",
+        "action": "Restart the print spooler on the print server, clear stuck jobs and re-add the printer."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "Nothing comes out of printer",
+      "expected": "Hardware",
+      "predicted": "Hardware",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "Workbook closes Excel",
+      "expected": "Software",
+      "predicted": "Software",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10491",
+        "action": "Test a copy in Excel safe mode. Have support isolate the failing add-in and verify normal launch."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "XL404 opening sheet",
+      "expected": "Software",
+      "predicted": "Software",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10481",
+        "action": "Test a copy in Excel safe mode. Have support isolate the failing add-in and verify normal launch."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Spreadsheet app quits",
+      "expected": "Software",
+      "predicted": "Software",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "Budget file freezes",
+      "expected": "Software",
+      "predicted": "Hardware",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "Chat app white screen",
+      "expected": "Software",
+      "predicted": "Software",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10529",
+        "action": "Clear the Teams client cache, sign out of stale tokens and restart the client."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "TMS207 joining meeting",
+      "expected": "Software",
+      "predicted": "Software",
+      "priority": "P1",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "Meetings app frozen on splash",
+      "expected": "Software",
+      "predicted": "Hardware",
+      "priority": "P2",
+      "prediction": "P3",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": {
+        "ref": "INC-10455",
+        "action": "Restart the print spooler on the print server, clear stuck jobs and re-add the printer."
+      },
+      "correct": false,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Teams closes on launch",
+      "expected": "Software",
+      "predicted": "Software",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10551",
+        "action": "Clear the Teams client cache, sign out of stale tokens and restart the client."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Postgres is unreachable",
+      "expected": "Database",
+      "predicted": "Database",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "SQL08001 from billing",
+      "expected": "Database",
+      "predicted": "Database",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10581",
+        "action": "Confirm the configured endpoint and service health. Ask the DBA to check connection pool usage and retry a read-only health check."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Database refuses connections",
+      "expected": "Database",
+      "predicted": "Database",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10587",
+        "action": "Confirm the configured endpoint and service health. Ask the DBA to check connection pool usage and retry a read-only health check."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "App pool exhausted",
+      "expected": "Database",
+      "predicted": "Software",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "VM429 during rollout",
+      "expected": "Cloud",
+      "predicted": "Cloud",
+      "priority": "P2",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10635",
+        "action": "Inspect regional quota and pending allocations. Submit an approved capacity request before retrying deployment."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Cloud instance quota exceeded",
+      "expected": "Cloud",
+      "predicted": "Cloud",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10635",
+        "action": "Inspect regional quota and pending allocations. Submit an approved capacity request before retrying deployment."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Compute provisioning fails",
+      "expected": "Cloud",
+      "predicted": "Cloud",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10625",
+        "action": "Inspect regional quota and pending allocations. Submit an approved capacity request before retrying deployment."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "Region out of capacity",
+      "expected": "Cloud",
+      "predicted": "Network",
+      "priority": "P1",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "ETL cannot read bucket",
+      "expected": "Cloud",
+      "predicted": "Cloud",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10683",
+        "action": "Check the bucket policy and the pipeline role. Restore the role in the policy and rerun the job."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "S3403 on object read",
+      "expected": "Cloud",
+      "predicted": "Cloud",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10709",
+        "action": "Check the bucket policy and the pipeline role. Restore the role in the policy and rerun the job."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "Pipeline storage permission error",
+      "expected": "Cloud",
+      "predicted": "Cloud",
+      "priority": "P1",
+      "prediction": "P4",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10676",
+        "action": "Check the bucket policy and the pipeline role. Restore the role in the policy and rerun the job."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 0
+    },
+    {
+      "title": "Data job blocked on bucket",
+      "expected": "Cloud",
+      "predicted": "Cloud",
+      "priority": "P2",
+      "prediction": "P3",
+      "precision": 0.8,
+      "recall": 0.08333333333333333,
+      "rr": 1,
+      "answer": {
+        "ref": "INC-10695",
+        "action": "Check the bucket policy and the pipeline role. Restore the role in the policy and rerun the job."
+      },
+      "correct": true,
+      "supported": true,
+      "ms": 1
+    },
+    {
+      "title": "It broke again",
+      "expected": "Other",
+      "predicted": "Software",
+      "priority": "P4",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "Nothing happens",
+      "expected": "Other",
+      "predicted": "Network",
+      "priority": "P1",
+      "prediction": "P1",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 0
+    },
+    {
+      "title": "Something is strange",
+      "expected": "Other",
+      "predicted": "Other",
+      "priority": "P2",
+      "prediction": "P1",
+      "precision": 1,
+      "recall": 0.10416666666666667,
+      "rr": 1,
+      "answer": null,
+      "correct": false,
+      "supported": false,
+      "ms": 1
+    },
+    {
+      "title": "Please assist urgently",
+      "expected": "Other",
+      "predicted": "Access",
+      "priority": "P3",
+      "prediction": "P3",
+      "precision": 0,
+      "recall": 0,
+      "rr": 0,
+      "answer": {
+        "ref": "INC-10155",
+        "action": "Verify identity via service desk policy. Use the approved account recovery portal and confirm sign in."
+      },
+      "correct": false,
+      "supported": true,
+      "ms": 0
+    }
+  ]
+}
