@@ -38,7 +38,7 @@ export function Inbox({ open }: { open: (id: string) => void }) {
   return <section>
     <div className="grid md:grid-cols-4 gap-2"><input type="search" placeholder="Search ID, title, symptoms or service" value={q} onChange={e => { setQ(e.target.value); setPage(1) }} />
       {select(source, setSource, ['live', 'historical', 'all'], '')}{select(status, setStatus, ['', 'Open', 'Resolved'], 'All statuses')}{select(priority, setPriority, ['', 'P1', 'P2', 'P3', 'P4'], 'All priorities')}</div>
-    {!data.items.length && <p>No tickets match. Create one with “+ New ticket”.</p>}
+    {!data.items.length && <p>No tickets match. Try changing the filters.</p>}
     {data.items.map(r => <button className="w-full text-left bg-white line" key={r._id} onClick={() => open(r._id)}><span className="tag">{r.priority}</span>
       <span className="flex-1">{r.title}<br /><small>{r._id} · {r.category} / {r.subcategory} · {r.service}{r.cluster && r.cluster !== r._id && ' · duplicate of ' + r.cluster}</small></span>{r.status}{r.ai && ' · ' + r.ai.decision}</button>)}
     <div className="line"><small>{data.total} tickets</small><button disabled={page === 1} onClick={() => setPage(page - 1)}>Previous</button><button disabled={page * 25 >= data.total} onClick={() => setPage(page + 1)}>Next</button></div>
@@ -95,8 +95,8 @@ export function Evaluation({ s, user, run, busy }: { s: Stats, user: User, run: 
   useEffect(() => { if (user.role === 'admin') api.get('/audit').then(r => setLog(r.data)) }, [user.role])
   const r = s.report
   return <><section><h2>Held-out synthetic benchmark</h2>
-    {user.role === 'admin' ? <button className="primary" disabled={busy} onClick={run}>Run evaluation</button> : <small>Only admins can run the evaluation.</small>}
-    {r && <><p>Last run {r.at}</p><Tiles items={Object.fromEntries(Object.entries(r.metrics).map(([k, v]) => [k, typeof v === 'number' ? +v.toFixed(3) : v]))} />
+    {user.role === 'admin' ? <button className="primary" disabled={busy} onClick={run}>Run evaluation</button> : <small>{user.role === 'demo' ? 'Recorded offline benchmark. Run the full app to repeat the evaluation.' : 'Only admins can run the evaluation.'}</small>}
+    {r && <>{r.at && <p>Last run {r.at}</p>}<Tiles items={Object.fromEntries(Object.entries(r.metrics).map(([k, v]) => [k, typeof v === 'number' ? +v.toFixed(3) : v]))} />
       <h2>Safety cases</h2>{r.safety.map(x => <p key={x.title}>{x.passed ? 'PASS' : 'FAIL'} · {x.title} → {x.decision}</p>)}
       <details><summary>Per-case results</summary>{r.cases.map(c => <p key={c.title}>{c.title} · {c.expected} → {c.predicted} · P@5 {c.precision} · {c.decision}</p>)}</details></>}</section>
     <section><h2>Security audit log</h2>{user.role !== 'admin' && <small>Visible to admins only.</small>}{log.map((e, i) => <p key={i}>{e.action} · {e.actor} <small>{new Date(e.at).toLocaleString()}</small></p>)}</section></>
