@@ -1,0 +1,14 @@
+**/node_modules
+**/.env
+**/dist
+**/__pycache__
+**/.venv
+**/.pytest_cache
+.git
+
+# Local tooling state
+backend/state.json
+**/.env.*
+!**/.env.example
+*.log
+
