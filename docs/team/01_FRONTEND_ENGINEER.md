@@ -1,13 +1,13 @@
 # Frontend Engineer
 
 ## 1. What you implemented
-React 18 + TypeScript + Vite, Tailwind, Recharts, Axios. Three files: `api.ts` (client, types), `main.tsx` (sign-in, navigation, shared actions), `views.tsx` (six pages).
+React 18 + TypeScript + Vite, Tailwind, Recharts, Axios. The full app starts in `src/main.tsx` and the GitHub Pages demo starts in `demo/entry.tsx`. Both use `api.ts` (client, types), `App.tsx` (navigation, shared actions) and `views.tsx` (six pages).
 
 ## 2. Important files
 | File | Responsibility |
 |---|---|
 | `src/api.ts` | Axios instance on `/api`, response types, `pct`/`min`/`errorText` |
-| `src/main.tsx` | `App`: user state, `run()` wrapper (busy, errors, 401 → sign-out), `refresh`, `open`, `submit`, `vote`, `close`, `evaluate` |
+| `src/App.tsx` | User state, `run()` wrapper (busy, errors, 401 → sign-out), `refresh`, `open`, `submit`, `vote`, `close`, `evaluate` |
 | `src/views.tsx` | `Dashboard`, `Inbox`, `NewTicket`, `Investigation`, `Incidents`, `Knowledge`, `Evaluation`, plus `Tiles` and `Source` |
 | `vite.config.ts` | Proxies `/api` to the Node API (dev and preview) |
 

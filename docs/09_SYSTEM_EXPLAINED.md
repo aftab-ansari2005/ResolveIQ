@@ -136,7 +136,8 @@ BM25 index, five logistic-regression classifiers and the KB catalog are rebuilt 
 | File | Contains |
 |---|---|
 | `api.ts` | Axios client (`/api`), TypeScript types for every response, formatters |
-| `main.tsx` | `App`: sign-in/register, navigation, shared actions (`run`, `refresh`, `open`, `submit`, `vote`, `close`, `evaluate`) |
+| `main.tsx` | Mounts the full application. The static demo uses `frontend/demo/entry.tsx` instead. |
+| `App.tsx` | Sign-in, registration, navigation and shared actions (`run`, `refresh`, `open`, `submit`, `vote`, `close`, `evaluate`) |
 | `views.tsx` | The six pages: `Dashboard`, `Inbox` (server-side search/filter/pages), `Investigation` (classification, decision, fix or withheld, citations, questions, trace, evidence), `Incidents`, `Knowledge` (drafts labelled), `Evaluation` (metrics, safety, audit log) |
 
 ## 6. Tests
